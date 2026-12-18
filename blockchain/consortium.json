@@ -1,0 +1,63 @@
+{
+  "chainId": "QG-FTP-2026",
+  "chainName": "琼港自贸港跨境溯源联盟链",
+  "version": 2,
+  "consensus": {
+    "algorithm": "EPoA 背书权威证明（Endorsement Proof of Authority）",
+    "quorum": 3,
+    "total": 4,
+    "proposerRule": "业务事件签发方担任本轮提议节点",
+    "endorsementRule": "不少于 3/4 联盟成员对区块头签名背书方可提交",
+    "gossip": "HTTP 点对点 Gossip 广播 + 最长有效链同步"
+  },
+  "members": [
+    {
+      "id": "supplier",
+      "name": "境外供应商",
+      "org": "南洋（新加坡）贸易有限公司",
+      "port": 7101,
+      "accent": "#3f6392",
+      "duty": "原产地备案、出口装箱发运",
+      "stages": ["origin_filing", "export_packing"]
+    },
+    {
+      "id": "carrier",
+      "name": "国际物流承运",
+      "org": "中远跨境海运物流",
+      "port": 7102,
+      "accent": "#6281a6",
+      "duty": "海运在途、温控记录、到港卸货",
+      "stages": ["sea_transport", "in_transit_temp", "arrival_unload"]
+    },
+    {
+      "id": "bonded",
+      "name": "自贸港保税仓",
+      "org": "海口综合保税区仓储",
+      "port": 7103,
+      "accent": "#7d8ba3",
+      "duty": "保税入库、仓内查验、分拣理货",
+      "stages": ["bonded_inbound", "warehouse_check", "sorting"]
+    },
+    {
+      "id": "customs",
+      "name": "口岸海关监管",
+      "org": "海口海关口岸监管",
+      "port": 7104,
+      "accent": "#b2605c",
+      "duty": "报关审单、查验与通关放行",
+      "stages": ["declaration_review", "inspection_release"]
+    }
+  ],
+  "stages": {
+    "origin_filing": "原产地备案",
+    "export_packing": "出口装箱发运",
+    "sea_transport": "国际海运在途",
+    "in_transit_temp": "在途温控记录",
+    "arrival_unload": "到港卸货交接",
+    "bonded_inbound": "自贸港保税入库",
+    "warehouse_check": "仓内查验",
+    "sorting": "分拣理货",
+    "declaration_review": "报关单证审核",
+    "inspection_release": "查验通关放行"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "qionggang-ftp-consortium",
+  "version": "2.0.0",
+  "private": true,
+  "description": "琼港链 · 基于自研联盟链的自贸港跨境商品溯源与存证系统",
+  "scripts": {
+    "setup": "npm install && npm --prefix frontend install && node blockchain/setup.js",
+    "start": "node scripts/start-all.js",
+    "chain": "node blockchain/launch.js",
+    "backend": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "check": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}

@@ -1,19 +1,15 @@
 {
-  "name": "backend",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "qionggang-backend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "业务后端：商品建档 / 流转上链 / 溯源聚合 / 单证验真",
+  "main": "server.js",
   "scripts": {
-    "start": "node ./index.js",
-    "ceshi": "node ./ceshiBackend.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.3.0",
-    "multer": "^2.5.0"
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
   }
 }

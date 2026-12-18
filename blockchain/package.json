@@ -1,0 +1,19 @@
+{
+  "name": "qionggang-blockchain",
+  "version": "2.0.0",
+  "private": true,
+  "description": "自研联盟链端：EPoA 背书共识 / 4 节点 / Merkle 区块头",
+  "main": "node.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node launch.js",
+    "node:supplier": "node node.js --node supplier",
+    "node:carrier": "node node.js --node carrier",
+    "node:bonded": "node node.js --node bonded",
+    "node:customs": "node node.js --node customs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
